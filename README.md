@@ -19,8 +19,8 @@ Security is the lens; systems are the playground. I don’t just use tools—I b
 <ol>
   <li>
     <b><a href="https://github.com/Burhanuddin-2001/socket-scanner">socket-scanner ↗</a></b> · <i>Python, standard library only</i><br/>
-    Event-driven port scanner. No threads: raw non-blocking sockets, I/O multiplexing, and a min-heap for timeout management. Built to understand what nmap does under the hood.<br/>
-    <sub><b>Shows:</b> TCP/IP internals · sockets as OS file descriptors · network reconnaissance</sub>
+    Event-driven TCP connect scanner. No threads: non-blocking sockets, I/O multiplexing, a sliding window, and a min-heap for timeouts. Reports open, closed, and filtered ports over IPv4 and IPv6. Built to understand what nmap does under the hood, then measured against it, with benchmark scripts and raw data in the repo.<br/>
+    <sub><b>Shows:</b> TCP/IP internals · sockets as OS file descriptors · network reconnaissance · reproducible benchmarking</sub>
   </li>
   <br/>
   <li>
@@ -94,6 +94,7 @@ Security is the lens; systems are the playground. I don’t just use tools—I b
 <p>
 <b>Website:</b> <a href="https://burhanuddin2001.me">Find me here!</a><br/>
 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/burhanuddin-cyber">burhanuddin-cyber ↗</a><br/>
+<b>Medium:</b> <a href="https://burhanuddin122001.medium.com">@burhanuddin122001 ↗</a><br/>
 <b>Email:</b> <a href="mailto:burhanuddin122001@gmail.com">burhanuddin122001@gmail.com</a>
 </p>
 
